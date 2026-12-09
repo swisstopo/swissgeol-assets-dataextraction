@@ -1,9 +1,9 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.13.*"
 
 [options]
-exclude-newer = "2026-10-27T14:02:42.02615207Z"
+exclude-newer = "0001-01-01T00:00:00Z" # This has no effect and is included for backwards compatibility when using relative exclude-newer values.
 exclude-newer-span = "P7D"
 
 [[package]]
@@ -2421,7 +2421,7 @@ requires-dist = [
     { name = "shap", specifier = "==0.54.1" },
     { name = "shapely", specifier = "==2.2.0" },
     { name = "swissgeol-assets-dataextraction", extras = ["dev", "test", "lint", "experiment-tracking"], marker = "extra == 'all'" },
-    { name = "swissgeol-boreholes-dataextraction", url = "https://github.com/swisstopo/swissgeol-boreholes-dataextraction/releases/download/v1.2.0/swissgeol_boreholes_dataextraction-1.2.0.dev63-py3-none-any.whl" },
+    { name = "swissgeol-boreholes-dataextraction", url = "https://github.com/swisstopo/swissgeol-boreholes-dataextraction/releases/download/v1.2.2/swissgeol_boreholes_dataextraction-1.2.2.dev1-py3-none-any.whl" },
     { name = "tabulate", specifier = ">=0.9.0,<0.10.0" },
     { name = "tqdm", specifier = ">=4.67.1,<5.0.0" },
     { name = "uvicorn", specifier = "==0.54.0" },
@@ -2431,8 +2431,8 @@ provides-extras = ["dev", "test", "lint", "experiment-tracking", "all"]
 
 [[package]]
 name = "swissgeol-boreholes-dataextraction"
-version = "1.2.0.dev63"
-source = { url = "https://github.com/swisstopo/swissgeol-boreholes-dataextraction/releases/download/v1.2.0/swissgeol_boreholes_dataextraction-1.2.0.dev63-py3-none-any.whl" }
+version = "1.2.2.dev1"
+source = { url = "https://github.com/swisstopo/swissgeol-boreholes-dataextraction/releases/download/v1.2.2/swissgeol_boreholes_dataextraction-1.2.2.dev1-py3-none-any.whl" }
 dependencies = [
     { name = "anthropic", extra = ["bedrock"] },
     { name = "backoff" },
@@ -2461,7 +2461,7 @@ dependencies = [
     { name = "scipy" },
 ]
 wheels = [
-    { url = "https://github.com/swisstopo/swissgeol-boreholes-dataextraction/releases/download/v1.2.0/swissgeol_boreholes_dataextraction-1.2.0.dev63-py3-none-any.whl", hash = "sha256:68cb96bfb975f13316bc02adb3d47fcc5904ebee45d759b062a882e908b8632e" },
+    { url = "https://github.com/swisstopo/swissgeol-boreholes-dataextraction/releases/download/v1.2.2/swissgeol_boreholes_dataextraction-1.2.2.dev1-py3-none-any.whl", hash = "sha256:0b94e54b25ac956349cdb6057d4fd72a5f75210eb58477fbb71da76a5eb14e38" },
 ]
 
 [package.metadata]
