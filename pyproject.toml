@@ -62,7 +62,7 @@ all = [
 
 # ---- Configuration for UV
 [tool.uv.sources]
-swissgeol-boreholes-dataextraction = { url = "https://github.com/swisstopo/swissgeol-boreholes-dataextraction/releases/download/v1.2.0/swissgeol_boreholes_dataextraction-1.2.0.dev63-py3-none-any.whl" }
+swissgeol-boreholes-dataextraction = { url = "https://github.com/swisstopo/swissgeol-boreholes-dataextraction/releases/download/v1.2.2/swissgeol_boreholes_dataextraction-1.2.2.dev1-py3-none-any.whl" }
 
 # ---- Configuration for Ruff
 [tool.ruff]
